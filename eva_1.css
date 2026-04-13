@@ -1,0 +1,131 @@
+/* Reseteo básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f2f5; /* Fondo grisáceo fuera de la hoja */
+    font-family: Arial, sans-serif;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* La "Hoja" del currículum */
+.contenedor-hoja {
+    background-color: white; 
+    width: 100%;
+    max-width: 900px;
+    min-height: 100vh;
+    border: 1px solid #ccc; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* Sombra para darle relieve */
+    display: flex;
+    flex-direction: column;
+}
+
+/* ENCABEZADO */
+header {
+    display: flex;
+    border-bottom: 2px solid black; /* Línea divisoria superior */
+}
+
+.foto-perfil {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.foto-perfil img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 2px solid black; /* Borde circular del boceto */
+    object-fit: cover;
+}
+
+.info-personal {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 8px;
+}
+
+.titulo {
+    font-size: 1.1em;
+    color: #444;
+}
+
+/* CUERPO PRINCIPAL */
+main {
+    display: flex;
+    flex-grow: 1; /* Empuja el footer hacia abajo */
+}
+
+.columna-izquierda {
+    width: 35%;
+    border-right: 2px solid black; /* Línea divisoria central */
+    padding: 30px;
+}
+
+.columna-derecha {
+    width: 65%;
+    padding: 30px;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    margin-top: 25px;
+}
+
+/* Quita el margen superior al primer título de cada columna */
+.columna-izquierda h2:first-child,
+.columna-derecha h2:first-child {
+    margin-top: 0;
+}
+
+ul {
+    list-style-type: none; /* Quitamos los puntos por defecto */
+}
+
+li {
+    margin-bottom: 15px;
+    line-height: 1.5;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* Agrega el guion "-" que pide el boceto antes de cada texto */
+li::before {
+    content: "- ";
+    position: absolute;
+    left: 0;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid black; /* Línea divisoria inferior */
+    padding: 20px 40px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #333;
+}
